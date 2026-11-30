@@ -32,10 +32,10 @@
     {
       "id": "premium_gratis",
       "titulo": "Herramientas",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Herramientas.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/herramientalite.jpeg",
       "acceso": "gratis",
-      "pantalla":"MenuPrincipal"
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
