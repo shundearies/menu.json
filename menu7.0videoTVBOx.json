@@ -25,7 +25,7 @@
     {
       "id": "juego_mosca",
       "titulo": "Juego de la mosca",
-      "url": "nativa",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/7892-removebg-preview%7E2.png",
       "acceso": "gratis"
     },
@@ -49,18 +49,18 @@
     {
       "id": "premium_gratis",
       "titulo": "Cuentas Iptv Gratis",
-      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Listasgratis.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
-      "pantalla":"MenuPrincipal"
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
       "titulo": "CLAVES DE ACCESO",
-      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Clave-Acceso.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/image_5bc06df5%7E2.png",
       "acceso": "gratis",
-      "pantalla":"MenuPrincipal"
+      "pantalla":""
     }
   ]
 }
