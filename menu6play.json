@@ -13,7 +13,7 @@
       "url": "user_input",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis",
-      "contrasena": "109898"
+      "contrasena": ""
     },
     {
       "id": "premium_gratis",
@@ -22,6 +22,15 @@
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
       "reproductor": "video_player_native"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "TV FULL HD",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/FullHD.zzz",
+      "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
+      "acceso": "gratis",
+      "pantalla":"",
+      "reproductor": "PantallaWebView"
     },
     {
       "id": "premium_gratis",
@@ -34,8 +43,22 @@
     {
       "id": "premium_gratis",
       "titulo": "WEB TV",
-      "url": "https://teledeportes.st/?p=tv",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/webtv.zzz",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/web%7E2.jpeg",
+      "acceso": "gratis"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "WEB PELICULAS",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/webpeliculas.zzz",
+      "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/web%7E2.jpeg",
+      "acceso": "gratis"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "RADIO MUNDIAL",
+      "url": "https://bagotechradio.com/",
+      "icono": "https://bagotechradio.com/icons/logo-oscuro.png",
       "acceso": "gratis"
     },
     {
@@ -59,6 +82,14 @@
       "titulo": "XTREMA",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Xtrematv.m3u",
       "icono": "https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png",
+      "acceso": "gratis",
+      "reproductor": "inapp_webview_player2"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "ENT TV",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/ENTChannel.m3u",
+      "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTCblcUVGia34-ZozvhtLuazlWX0L5NmkhCpgp7GuMsl_VCM_CvgyRNRo&s=10",
       "acceso": "gratis",
       "reproductor": "inapp_webview_player2"
     },
@@ -89,18 +120,28 @@
     {
       "id": "premium_gratis",
       "titulo": "ROKU CHANNELS",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/roku-playlist-generator/refs/heads/main/roku.m3u",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/roku_all.txt",
       "icono": "https://cigars.roku.com/v1/cover/198x148/https%3A%2F%2Frsp.web.roku.com%2Fproduction%2F8f350042-ae1d-48b1-bf51-e09a2348483f",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2"
+      "reproductor":"inapp_webview_player2",
+      "pantalla": "PantallaListaIPTV"
     },
     {
       "id": "premium_gratis",
-      "titulo": "DEPORTES OPC 1",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/streamtp.sbs.json.bbb",
+      "titulo": "DEPORTES",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/cdplay.live.txt",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Deportes%7E2.jpeg",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2"
+      "reproductor":"inapp_webview_player2",
+      "pantalla":"MpdScreenFull"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "AGENDA DEPORTIVA",
+      "url": "https://www.rbtvplus18.site/es",
+      "icono": "https://statics1.tcpwe138stya.ru/img/rb/web-logo-rbplus.png",
+      "acceso": "gratis",
+      "reproductor":""
     },
     {
       "id": "premium_gratis",
@@ -129,6 +170,14 @@
     },
     {
       "id": "premium_gratis",
+      "titulo": "FREETV",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/freetv.m3u",
+      "icono": "https://www.freetv.com/themes/custom/oly/freetv/logo.png",
+      "acceso": "gratis",
+      "reproductor": "inapp_webview_player2"
+    },
+    {
+      "id": "premium_gratis",
       "titulo": "Usuarios Premium",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Pruebaplaylism3u.zzz",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/9bd5dcaf-17c3-46f3-8b0e-30e539fb6ddc.jpeg",
@@ -146,7 +195,7 @@
       "id": "premium_gratis",
       "titulo": "MÚSICA",
       "url": "https://raw.githubusercontent.com/chapkazi25-web/extracted-m3u8/refs/heads/main/tvivu_music_hd.m3u",
-      "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/9bd5dcaf-17c3-46f3-8b0e-30e539fb6ddc.jpeg",
+      "icono": "https://thumbs.dreamstime.com/b/dise%C3%B1o-de-lujo-del-logotipo-la-m%C3%BAsica-emblema-musical-brillante-oro-111618781.jpg?w=768",
       "acceso": "gratis",
       "pantalla":"PantallaListaIPTV"
     },
@@ -160,10 +209,20 @@
     {
       "id": "premium_gratis",
       "titulo": "Entretenimiento Latino",
-      "url": "https://github.com/shundearies/Canales-Iptv/raw/refs/heads/main/PeliculasLatinos1.m3u",
+      "url": "https://github.com/shundearies/skipperImg/raw/refs/heads/main/pelissm.m3u",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Entretenimiento%7E2.jpeg",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2"
+      "reproductor": "inapp_webview_player2",
+      "pantalla": "NetflixDashboardScreen"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "CANALES YOUTUBE",
+      "url": "https://m3ukodi.com/site/playlist_tube/generate_m3u.php",
+      "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMIrLdQfYDddPWaSP3GAKj422bSLqpSaDuYu13sqMZeA&s",
+      "acceso": "gratis",
+      "reproductor": "inapp_webview_player2",
+      "pantalla": "PantallaListaIPTV"
     },
     {
       "id": "España Locales",
@@ -253,8 +312,17 @@
       "id": "premium_gratis",
       "titulo": "TCL CHANNELS",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/tcl.m3u8",
-      "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/TCL.jpeg",
+      "icono": "https://play-lh.googleusercontent.com/Mna5nOYhZLmqxLeOg8aJv9N_yn010jxM5aJjiouZmlD480M0GK7ORHyM-47PEnRAJcsVZDHabQnfF9E40QsS6g",
       "acceso": "gratis"
+    },
+    {
+      "id": "premium_gratis",
+      "titulo": "SONY CHANNELS",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Sonychannel.json",
+      "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/250px-Sony_Channel_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "acceso": "gratis",
+      "reproductor": "ReproductorFullScreen22",
+      "pantalla":"SmartListScreen"
     }
   ]
     }
