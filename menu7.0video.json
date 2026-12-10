@@ -67,7 +67,7 @@
       "titulo": "CLAVES DE ACCESO",
       "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Clave-Acceso.json",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/image_5bc06df5%7E2.png",
-      "acceso": "gratis",
+      "acceso": "anuncio",
       "pantalla":"MenuPrincipal"
     }
   ]
