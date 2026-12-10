@@ -59,7 +59,7 @@
       "titulo": "Cuentas Iptv Gratis",
       "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Listasgratis.json",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
-      "acceso": "gratis",
+      "acceso": "anuncio",
       "pantalla":"MenuPrincipal"
     },
     {
