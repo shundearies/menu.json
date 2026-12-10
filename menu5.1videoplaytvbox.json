@@ -40,24 +40,24 @@
     {
       "id": "premium_gratis",
       "titulo": "Premium tv gratis",
-      "url": "https://shundearies.github.io/Paginas-de-acceso/premium1/",
+      "url": "https://actualizame.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
-      "contrasena": "4040"
+      "contrasena": ""
     },
     {
       "id": "premium_gratis",
       "titulo": "Cuentas Iptv Gratis",
-      "url": "https://shundearies.github.io/Paginas-de-acceso/PlutoTv/",
+      "url": "https://actualizame.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
-      "acceso": "anuncio"
+      "acceso": "gratis"
     },
     {
       "id": "premium_gratis",
       "titulo": "CLAVES DE ACCESO",
-      "url": "https://skipperclaves.pages.dev/redireccionclaves/aclaves",
+      "url": "https://actualizame.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/image_5bc06df5%7E2.png",
-      "acceso": "anuncio"
+      "acceso": "gratis"
     }
   ]
 }
