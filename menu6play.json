@@ -68,7 +68,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Xtrematv.m3u",
       "icono": "https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -76,7 +76,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/ENTChannel.m3u",
       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTCblcUVGia34-ZozvhtLuazlWX0L5NmkhCpgp7GuMsl_VCM_CvgyRNRo&s=10",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -109,7 +109,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/roku_all.txt",
       "icono": "https://cigars.roku.com/v1/cover/198x148/https%3A%2F%2Frsp.web.roku.com%2Fproduction%2F8f350042-ae1d-48b1-bf51-e09a2348483f",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2",
+      "reproductor":"videojs",
       "pantalla": "PantallaListaIPTV"
     },
     {
@@ -160,7 +160,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/24-7.zzz",
       "icono": "http://i.tvcluboficial.com/247.png",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -168,7 +168,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/freetv.m3u",
       "icono": "https://www.freetv.com/themes/custom/oly/freetv/logo.png",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -183,7 +183,8 @@
       "url": "https://spinoff.link/coleccion/lista.m3u",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/9bd5dcaf-17c3-46f3-8b0e-30e539fb6ddc.jpeg",
       "acceso": "gratis",
-      "pantalla":"PantallaListaIPTV"
+      "pantalla":"PantallaListaIPTV",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -191,14 +192,16 @@
       "url": "https://raw.githubusercontent.com/chapkazi25-web/extracted-m3u8/refs/heads/main/tvivu_music_hd.m3u",
       "icono": "https://thumbs.dreamstime.com/b/dise%C3%B1o-de-lujo-del-logotipo-la-m%C3%BAsica-emblema-musical-brillante-oro-111618781.jpg?w=768",
       "acceso": "gratis",
-      "pantalla":"PantallaListaIPTV"
+      "pantalla":"PantallaListaIPTV",
+      reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Mexico Locales",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/MexicoLocales.m3u",
       "icono": "https://m.media-amazon.com/images/I/71xZU2JbzAL._AC_UF894,1000_QL80_FMwebp_.jpg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -206,7 +209,7 @@
       "url": "https://drive.usercontent.google.com/u/0/uc?id=1QNy2ULbzhqK2xKCpF3FMX5G52IGfukk-&export=download",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Entretenimiento%7E2.jpeg",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2",
+      "reproductor": "videojs",
       "pantalla": "NetflixDashboardScreen"
     },
     {
@@ -215,7 +218,7 @@
       "url": "https://m3ukodi.com/site/playlist_tube/generate_m3u.php",
       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMIrLdQfYDddPWaSP3GAKj422bSLqpSaDuYu13sqMZeA&s",
       "acceso": "gratis",
-      "reproductor": "inapp_webview_player2",
+      "reproductor": "videojs",
       "pantalla": "PantallaListaIPTV"
     },
     {
@@ -223,70 +226,80 @@
       "titulo": "España Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/canalesdelaweb.m3u",
       "icono": "https://www.flagsonline.it/uploads/2016-9-2/420-272/spagna.jpg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Argentina Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/argentina.m3u",
       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1920px-Flag_of_Argentina.svg.png",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Colombia Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/colombia.m3u",
       "icono": "https://www.flagsonline.it/uploads/2016-6-6/420-272/colombia.jpg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Multipaises Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/listas2345.m3u",
       "icono": "https://thumbs.dreamstime.com/b/banderas-internacionales-del-mundo-del-globo-33017697.jpg?w=768",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Honduras Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/honduras.m3u",
       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/330px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Mexico Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/mexico.m3u",
       "icono": "https://m.media-amazon.com/images/I/71xZU2JbzAL._AC_UF894,1000_QL80_FMwebp_.jpg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Ecuador Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/ecuador.m3u",
       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/1920px-Flag_of_Ecuador.svg.png",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Costa Rica Locales",
       "url": "https://raw.githubusercontent.com/Duartegame/listas/refs/heads/main/costarica.m3u",
       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Costa_Rica_%28state%29.svg/1920px-Flag_of_Costa_Rica_%28state%29.svg.png",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Conejitas Traviesas",
       "url": "http://adultiptv.net/chs.m3u",
       "icono": "https://i.ebayimg.com/images/g/gTQAAOSw-TZoF3Jq/s-l1200.webp",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "LG Channels",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/LGChannels.zzz",
       "icono": "https://www.enterprise.rakuten.tv/wp-content/uploads/2025/09/LG-Channels-logo-300x214.png",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -294,20 +307,23 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Rakuten.zzz",
       "icono": "https://www.enterprise.rakuten.tv/wp-content/uploads/2025/08/Rakuten-TV-Enterprise_Logo-Color_2-line.png",
       "acceso": "gratis"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "Mx_Samsung",
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/mx_samsung.m3u",
       "icono": "https://img.global.news.samsung.com/mx/wp-content/uploads/2026/01/Samsung-TV-Plus_1000.jpg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
       "titulo": "TCL CHANNELS",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/tcl.m3u8",
       "icono": "https://play-lh.googleusercontent.com/Mna5nOYhZLmqxLeOg8aJv9N_yn010jxM5aJjiouZmlD480M0GK7ORHyM-47PEnRAJcsVZDHabQnfF9E40QsS6g",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
@@ -315,7 +331,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Sonychannel.json",
       "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/250px-Sony_Channel_Logo.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "acceso": "gratis",
-      "reproductor": "ReproductorFullScreen22",
+      "reproductor": "videojs",
       "pantalla":"SmartListScreen"
     }
   ]
