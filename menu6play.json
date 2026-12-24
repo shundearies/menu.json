@@ -114,15 +114,6 @@
     },
     {
       "id": "premium_gratis",
-      "titulo": "DEPORTES",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/cdplay.live.txt",
-      "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Deportes%7E2.jpeg",
-      "acceso": "gratis",
-      "reproductor":"inapp_webview_player2",
-      "pantalla":"MpdScreenFull"
-    },
-    {
-      "id": "premium_gratis",
       "titulo": "AGENDA DEPORTIVA",
       "url": "https://www.rbtvplus19.beauty/es",
       "icono": "https://statics1.tcpwe138stya.ru/img/rb/web-logo-rbplus.png",
