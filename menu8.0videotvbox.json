@@ -3,7 +3,7 @@
        {
       "id": "panel",
       "titulo": "videomenu",
-      "video": "https://github.com/shundearies/Videos/raw/refs/heads/main/emma.mp4",
+      "video": "https://github.com/shundearies/skipperImg/raw/refs/heads/main/navidad.mp4",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis"
     },    
@@ -48,7 +48,7 @@
     {
       "id": "premium_gratis",
       "titulo": "Premium tv gratis",
-      "url": "https://skipper-2od.pages.dev/link2/cuentasiptv,https://panel-dn5.pages.dev/",
+      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/menu6play.json",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
       "contrasena": "",
