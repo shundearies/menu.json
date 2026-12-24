@@ -60,7 +60,7 @@
       "icono": "https://www.runtime.tv/themes/custom/run/runtime/logo.png",
       "acceso": "gratis",
       "reproductor":"videojs",
-      "pantalla": "
+      "pantalla": ""
     },
     {
       "id": "premium_gratis",
