@@ -149,7 +149,7 @@
     {
       "id": "premium_gratis",
       "titulo": "PLEX TV",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Plex-all.zzz",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Plex-all2.zzz",
       "icono": "https://dn721809.ca.archive.org/0/items/plex-logo_202103/plex-logo.jpg",
       "acceso": "gratis",
       "reproductor":"inapp_webview_player2"
@@ -296,7 +296,7 @@
     {
       "id": "premium_gratis",
       "titulo": "LG Channels",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/LGChannels.zzz",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/LGChannels2.zzz",
       "icono": "https://www.enterprise.rakuten.tv/wp-content/uploads/2025/09/LG-Channels-logo-300x214.png",
       "acceso": "gratis",
       "reproductor": "videojs"
@@ -304,7 +304,7 @@
     {
       "id": "premium_gratis",
       "titulo": "Es_Rakuten Tv",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Rakuten.zzz",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Rakuten2.zzz",
       "icono": "https://www.enterprise.rakuten.tv/wp-content/uploads/2025/08/Rakuten-TV-Enterprise_Logo-Color_2-line.png",
       "acceso": "gratis"
       "reproductor": "videojs"
