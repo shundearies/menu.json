@@ -193,7 +193,7 @@
       "icono": "https://thumbs.dreamstime.com/b/dise%C3%B1o-de-lujo-del-logotipo-la-m%C3%BAsica-emblema-musical-brillante-oro-111618781.jpg?w=768",
       "acceso": "gratis",
       "pantalla":"PantallaListaIPTV",
-      reproductor": "videojs"
+      "reproductor": "videojs"
     },
     {
       "id": "premium_gratis",
