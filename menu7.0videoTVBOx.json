@@ -17,10 +17,10 @@
     {
       "id": "mi_lista_propia",
       "titulo": "SUBIR MI LISTA",
-      "url": "user_input",
+      "url": "https://actualizame.pages.dev/",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis",
-      "contrasena": "0000"
+      "contrasena": ""
     },
     {
       "id": "info",
@@ -48,11 +48,11 @@
     {
       "id": "premium_gratis",
       "titulo": "Premium tv gratis",
-      "url": "https://skipper-2od.pages.dev/link2/cuentasiptv,https://panel-dn5.pages.dev/",
+      "url": "https://actualizame.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
-      "contrasena": "1010",
-      "pantalla":"WebViewDosPage"
+      "contrasena": "",
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
