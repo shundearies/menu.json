@@ -189,7 +189,8 @@
       "titulo": "Usuarios Premium",
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Pruebaplaylism3u.zzz",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/9bd5dcaf-17c3-46f3-8b0e-30e539fb6ddc.jpeg",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "contrasena": "bloqueado"
     },
     {
       "id": "premium_gratis",
@@ -293,7 +294,8 @@
       "titulo": "Conejitas Traviesas",
       "url": "http://adultiptv.net/chs.m3u",
       "icono": "https://i.ebayimg.com/images/g/gTQAAOSw-TZoF3Jq/s-l1200.webp",
-      "acceso": "gratis"
+      "acceso": "gratis",
+      "contrasena": "bloqueado"
     },
     {
       "id": "premium_gratis",
