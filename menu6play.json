@@ -89,7 +89,7 @@
     {
       "id": "premium_gratis",
       "titulo": "CANELA TV",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/canelatv.json.bbb",
+      "url": "https://raw.githubusercontent.com/",
       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZovZVfztzOs64or-gTtkyH5vdBi_rn-3bklxSlksO_Q&s",
       "acceso": "gratis",
       "reproductor":"inapp_webview_player2"
@@ -97,10 +97,11 @@
     {
       "id": "premium_gratis",
       "titulo": "TUBI",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/TUBI.zzz",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/tubi_playlist.m3u",
       "icono": "https://static.wikia.nocookie.net/youtube/images/e/e4/Tubi.jpg/revision/latest?cb=20241013024846",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2"
+      "reproductor":"videojs",
+      "pantalla" "PantallaListaIPTV"
     },
     {
       "id": "premium_gratis",
@@ -123,7 +124,7 @@
     {
       "id": "premium_gratis",
       "titulo": "AGENDA DEPORTIVA",
-      "url": "https://www.rbtvplus19.cfd/es",
+      "url": "https://www.rbtvplus19.beauty/es",
       "icono": "https://statics1.tcpwe138stya.ru/img/rb/web-logo-rbplus.png",
       "acceso": "gratis",
       "reproductor":""
