@@ -56,18 +56,11 @@
     {
       "id": "premium_gratis",
       "titulo": "RUN:TIME",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/RunTime(web).json.bbb",
+      "url": "https://raw.githubusercontent.com/yIsus-mEx/AF1CIONADOS/refs/heads/main/TV.FREE.RuntimeTV.w3u",
       "icono": "https://www.runtime.tv/themes/custom/run/runtime/logo.png",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2"
-    },
-    {
-      "id": "premium_gratis",
-      "titulo": "TV AZTECA (geo-bloqueo)",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/TvAzteca.json.yyy",
-      "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl9VJim2N1Y-TNuinHZyfcZwoPSmYbzsVd-dqGbLgHEYBNsK_oUaYhYDU&s=10",
-      "acceso": "gratis",
-      "reproductor":"inapp_webview_player2"
+      "reproductor":"videojs",
+      "pantalla": "
     },
     {
       "id": "premium_gratis",
@@ -88,7 +81,7 @@
     {
       "id": "premium_gratis",
       "titulo": "PLUTO TV",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Pluto.zzz",
+      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Pluto2.zzz",
       "icono": "https://static.wikia.nocookie.net/logopedia/images/d/d8/PlutoTV.png/revision/latest?cb=20240126210022",
       "acceso": "gratis",
       "reproductor":"inapp_webview_player"
