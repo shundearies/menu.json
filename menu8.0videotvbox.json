@@ -3,7 +3,7 @@
        {
       "id": "panel",
       "titulo": "videomenu",
-      "video": "https://github.com/shundearies/Videos/raw/refs/heads/main/MONSTER%20GAROU%20VS%20BOMB.mp4",
+      "video": "https://github.com/shundearies/Videos/raw/refs/heads/main/emma.mp4",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis"
     },    
@@ -20,7 +20,7 @@
       "url": "user_input",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis",
-      "contrasena": "0000"
+      "contrasena": ""
     },
     {
       "id": "info",
@@ -33,42 +33,42 @@
     {
       "id": "juego_mosca",
       "titulo": "Juego de la mosca",
-      "url": "nativa",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/7892-removebg-preview%7E2.png",
       "acceso": "gratis"
     },
     {
       "id": "premium_gratis",
       "titulo": "Herramientas",
-      "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Herramientas.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/herramientalite.jpeg",
-      "acceso": "anuncio",
-      "pantalla":"MenuPrincipal"
+      "acceso": "gratis",
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
       "titulo": "Premium tv gratis",
-      "url": "https://skipper-2od.pages.dev/link1/premium1,https://panel-dn5.pages.dev/",
+      "url": "https://skipper-2od.pages.dev/link2/cuentasiptv,https://panel-dn5.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
-      "contrasena": "1010",
+      "contrasena": "",
       "pantalla":"WebViewDosPage"
     },
     {
       "id": "premium_gratis",
       "titulo": "Cuentas Iptv Gratis",
-      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Listasgratis.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
-      "acceso": "anuncio",
-      "pantalla":"MenuPrincipal"
+      "acceso": "gratis",
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
       "titulo": "CLAVES DE ACCESO",
-      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/Clave-Acceso.json",
+      "url": "https://error-2x3.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/image_5bc06df5%7E2.png",
-      "acceso": "anuncio",
-      "pantalla":"MenuPrincipal"
+      "acceso": "gratis",
+      "pantalla":""
     }
   ]
 }
