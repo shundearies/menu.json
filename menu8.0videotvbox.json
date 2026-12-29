@@ -48,11 +48,11 @@
     {
       "id": "premium_gratis",
       "titulo": "Premium tv gratis",
-      "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/menu6play.json",
+      "url": "https://keyacceso.pages.dev/",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
       "contrasena": "",
-      "pantalla":"MenuPrincipal"
+      "pantalla":""
     },
     {
       "id": "premium_gratis",
