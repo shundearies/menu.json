@@ -132,7 +132,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/cdplay.live.txt",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Deportes%7E2.jpeg",
       "acceso": "gratis",
-      "reproductor":"inapp_webview_player2",
+      "reproductor":"ReproductorFullScreen",
       "pantalla":"MpdScreenFull"
     },
     {
