@@ -20,7 +20,7 @@
       "url": "user_input",
       "icono": "https://cdn-icons-png.flaticon.com/512/6041/6041130.png",
       "acceso": "gratis",
-      "contrasena": ""
+      "contrasena": "0000"
     },
     {
       "id": "info",
@@ -51,7 +51,7 @@
       "url": "https://raw.githubusercontent.com/shundearies/menu.json/refs/heads/main/menu6play.json",
       "icono": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/premium%7E2.jpeg",
       "acceso": "gratis",
-      "contrasena": "",
+      "contrasena": "1010",
       "pantalla":"MenuPrincipal"
     },
     {
